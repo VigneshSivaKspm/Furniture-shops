@@ -1,0 +1,99 @@
+:root {
+  /* LEO Furniture Colour Palette */
+  --color-primary: #594437;          /* Smoked Walnut */
+  --color-primary-hover: #47362b;
+  --color-secondary: #737B63;        /* Muted Olive */
+  --color-accent: #B76D51;           /* Warm Terracotta */
+  --color-accent-hover: #9f5a40;
+  --color-dark: #242B26;             /* Forest Charcoal */
+  --color-bg-main: #F8F6F0;          /* Natural Linen */
+  --color-bg-secondary: #EDE7DC;     /* Soft Oat */
+  --color-bg-decorative: #E4E8DD;    /* Pale Sage */
+  --color-text-primary: #292A25;     /* Warm Black */
+  --color-text-secondary: #706F66;   /* Stone Grey */
+  --color-border: #D9D1C4;           /* Natural Sand */
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout Tokens */
+  --container-max: 1440px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Developer Attribution — Independent of LEO Furniture Brand Palette */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  line-height: 1.65;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-spec {
+  font-family: var(--font-mono);
+}
+
+.container-arch {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 3.5vw, 3.5rem);
+  padding-right: clamp(1.25rem, 3.5vw, 3.5rem);
+}
+
+.section-pad {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+@media (min-width: 768px) {
+  .section-pad {
+    padding-top: 84px;
+    padding-bottom: 84px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-pad {
+    padding-top: 112px;
+    padding-bottom: 112px;
+  }
+}
+
+/* Accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
